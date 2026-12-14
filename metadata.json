@@ -1,0 +1,6 @@
+{
+  "name": "ArthroTwin",
+  "description": "Vendor-neutral AI CT scan analyzer and 3D orthopedic digital twin platform for shoulder and knee arthroplasty surgical planning and biomechanical outcome prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
